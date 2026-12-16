@@ -1,8 +1,8 @@
 class Tabletist < Formula
   desc "Native database client for PostgreSQL, MySQL, SQLite, BigQuery and data files"
   homepage "https://igor.works/tabletist/"
-  url "https://github.com/igor-alexandrov/tabletist/releases/download/v0.10.0/tabletist-v0.10.0-source.tar.gz"
-  sha256 "1ddae1ac98ba3d7a83e2e7b5b7f43540e534da7710df24971ce35c8d025bfff8"
+  url "https://github.com/igor-alexandrov/tabletist/releases/download/v0.11.0/tabletist-v0.11.0-source.tar.gz"
+  sha256 "afbe89f7d77f49b07927af6ffff1e5c8fa4662d6f6320fe3ef425a0a9b0de831"
   license "MIT"
   head "https://github.com/igor-alexandrov/tabletist.git", branch: "main"
 
