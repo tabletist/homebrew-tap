@@ -1,24 +1,25 @@
-# Homebrew tap
+# Tabletist Homebrew tap
 
-The Homebrew formula for [Tabletist](https://igor.works/tabletist/), a fast,
-native database client for PostgreSQL, MySQL, SQLite and BigQuery, built
-from the release's source with Homebrew's Rust:
+Build [Tabletist](https://tabletist.com/) from source on macOS or Linux with Homebrew’s Rust.
 
 ```bash
-brew install igor-alexandrov/tabletist/tabletist
+brew install tabletist/tap/tabletist
 ```
 
-It installs the `tabletist` program, not the app. The app itself is in
-Homebrew's own casks:
+This installs the `tabletist` executable. Run `brew upgrade tabletist` to update it.
+
+For the signed macOS app, install Homebrew’s official cask.
 
 ```bash
 brew install --cask tabletist
 ```
 
-A copy installed with this tap's old cask moves to Homebrew's cask on its
+A copy installed with this tap’s former cask moves to Homebrew’s cask on its
 next `brew update` (`tap_migrations.json`).
 
-`Formula/tabletist.rb` is rendered on each release by the
-[release workflow](https://github.com/igor-alexandrov/tabletist/blob/main/.github/workflows/release.yml)
-from `packaging/homebrew/tabletist-formula.rb.in` in the Tabletist repository.
-Change the formula there: an edit made here is replaced by the next release.
+## Maintaining the formula
+
+The [release workflow](https://github.com/tabletist/tabletist/blob/main/.github/workflows/release.yml)
+renders `Formula/tabletist.rb` on each stable release. Edit the
+[formula template](https://github.com/tabletist/tabletist/blob/main/packaging/homebrew/tabletist-formula.rb.in)
+in the Tabletist repository. The next release replaces edits made here.
