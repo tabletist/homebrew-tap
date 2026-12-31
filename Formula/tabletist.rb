@@ -1,8 +1,8 @@
 class Tabletist < Formula
   desc "Native database client for PostgreSQL, MySQL, SQLite, BigQuery and data files"
   homepage "https://tabletist.com/"
-  url "https://github.com/tabletist/tabletist/releases/download/v2026.12.2/tabletist-v2026.12.2-source.tar.gz"
-  sha256 "72f158e45951cf519a0bcdf8252069a85f0524e6369e25c16a696c9fdbde0a65"
+  url "https://github.com/tabletist/tabletist/releases/download/v2026.12.3/tabletist-v2026.12.3-source.tar.gz"
+  sha256 "456e9ec480948329ded068d19c17030d1a999180768d10d0fb82f599bce5a119"
   license "MIT"
   head "https://github.com/tabletist/tabletist.git", branch: "main"
 
